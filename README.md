@@ -171,15 +171,8 @@ Telegram integration for sales reporting and notifications.
 
 **PNG filename:** `telegram_bot.png`
 
-### Reference Bill
-
-Reference image demonstrating the generated bill format.
-
-![Reference Bill](docs/images/printed_bill.png)
-
-**PNG filename:** `RC-26-27-0001_reference.png`
-
 ---
+
 ## 🚀 Live Demo of POS & Owner Dashboard
 
 [Open Cafe POS Management System](https://cafe-pos-management-system.streamlit.app/)
