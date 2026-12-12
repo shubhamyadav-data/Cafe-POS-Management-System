@@ -180,6 +180,9 @@ Reference image demonstrating the generated bill format.
 **PNG filename:** `RC-26-27-0001_reference.png`
 
 ---
+## 🚀 Live Demo
+
+[Open Cafe POS Management System](https://cafe-pos-management-system.streamlit.app/)
 
 ## 7. Technology Stack
 
