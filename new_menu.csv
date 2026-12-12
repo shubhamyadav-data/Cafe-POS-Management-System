@@ -1,0 +1,33 @@
+category,name,price
+Hot Brews,Americano,99
+Hot Brews,Cappuccino,130
+Hot Brews,Café Latte,130
+Hot Brews,Flat White,130
+Hot Brews,Café Mocha,150
+Hot Brews,Roddy's Signature Coffee,159
+Cold Brews,Iced Americano,110
+Cold Brews,Iced Cappuccino,120
+Cold Brews,Iced Café Latte,120
+Cold Brews,Spanish Latte,149
+Cold Brews,Iced Mocha,159
+Cold Brews,Roddy's Signature Cold Coffee,189
+Fresh Juice,Pineapple,99
+Fresh Juice,Watermelon,99
+Fresh Juice,Sweet Lime (Mosambi),99
+Fresh Juice,Pomegranate (Anar),120
+Fruit Shakes,Banana,110
+Fruit Shakes,Apple,125
+Crush Shakes,Mango,99
+Crush Shakes,Strawberry,99
+Crush Shakes,Vanilla,99
+Iced Tea,Lemon Iced Tea,89
+Iced Tea,Peach Iced Tea,89
+Iced Tea,Fresh Lime Soda,79
+Sandwiches,Paneer Heist,120
+Sandwiches,Triple Threat (Club Sandwich),150
+Sandwiches,Hot Pursuit (Cheesy Grill),160
+Sandwiches,Green Room Crunch (Spinach and Corn Treat),150
+Sandwiches,Masala Blockbuster,120
+Sandwiches,Green Rebel (Sprouts and More),120
+Sandwiches,Bombay Stunt Masala,180
+Sandwiches,Roddy's Special,200

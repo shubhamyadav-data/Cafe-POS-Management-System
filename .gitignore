@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Secrets - never commit
+.env
+
+# Live shop data - never commit (the test samples in tests/fixtures are fine)
+/roddy_cafe.db
+/roddy_cafe.db-wal
+/roddy_cafe.db-shm
+monthly_sales/*
+!monthly_sales/e-bill/
+monthly_sales/e-bill/*
+!monthly_sales/e-bill/roddy_logo.png
+assets/
+
+# Logs and exports
+*.log
+*.xlsx
+backups/
+# Windows and editor files
+Thumbs.db
+Desktop.ini
+.vscode/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+*.bak
+
+# Allow one reference e-bill for documentation
+!monthly_sales/e-bill/RC-26-27-0001.pdf
+
+# Exclude local test fixture files
+/tests/fixtures/
+
+# Exclude local test fixture files
+/tests/fixtures/
+
+# Keep original reference bill private
+monthly_sales/e-bill/RC-26-27-0001.pdf
+
+# Internal documentation - keep local only
+docs/CHANGES-v5.txt
+docs/CHANGES-v5.1.txt
+docs/database_design/sqlite_inspection.json
