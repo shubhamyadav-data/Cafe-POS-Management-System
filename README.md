@@ -183,7 +183,8 @@ Reference image demonstrating the generated bill format.
 ## 🚀 Live Demo
 
 [Open Cafe POS Management System](https://cafe-pos-management-system.streamlit.app/)
-
+[Owner Dashboard](https://ownerdashboard.streamlit.app/)
+---
 ## 7. Technology Stack
 
 | Technology | Purpose |
